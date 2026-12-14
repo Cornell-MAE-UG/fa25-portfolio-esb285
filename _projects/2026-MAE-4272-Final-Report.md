@@ -30,4 +30,4 @@ We all worked together to define the design objectives we wanted to target. I co
 
 ![Figure 3. Experimental shaft power and power coefficient plotted against rotational speed for the different wind speeds]({{ "/assets/images/actual_images_used/graph2.png" | relative_url }}){: .center-image style="width: 350px"}
 
-![Figure 4. ANSYS structural simulation and the manufactured rotor during wind-tunnel testing]({{ "/assets/images/actual_images_used/ansys11.JPG" | relative_url }}){: .center-image style="width: 350px"}
+![Figure 4. ANSYS structural simulation and the manufactured rotor during wind-tunnel testing]({{ "/assets/images/actual_images_used/ansys11.jpg" | relative_url }}){: .center-image style="width: 350px"}
